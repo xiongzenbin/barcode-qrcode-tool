@@ -1,0 +1,16 @@
+# 文本文件统一 LF 入库；Windows 检出为 CRLF（.vb 源码必须是带 BOM 的 UTF-8，构建脚本会自动补齐 BOM）
+* text=auto
+
+*.vb     text eol=crlf
+*.ps1    text eol=crlf
+*.sln    text eol=crlf
+*.vbproj text eol=crlf
+*.vdproj text eol=crlf
+*.config text eol=crlf
+*.md     text eol=lf
+
+*.ico    binary
+*.png    binary
+*.exe    binary
+*.msi    binary
+*.zip    binary

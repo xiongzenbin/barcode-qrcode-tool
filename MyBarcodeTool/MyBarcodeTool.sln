@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "MyBarcodeTool", "MyBarcodeTool.vbproj", "{447B6BDB-136A-45F0-95A0-1486CC7DCC0E}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "条码二维码工具", "..\安装包\条码二维码工具.vdproj", "{BE25BE5E-FD1D-049A-813D-63F320EA9E9B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{447B6BDB-136A-45F0-95A0-1486CC7DCC0E} = {447B6BDB-136A-45F0-95A0-1486CC7DCC0E}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{447B6BDB-136A-45F0-95A0-1486CC7DCC0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{447B6BDB-136A-45F0-95A0-1486CC7DCC0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{447B6BDB-136A-45F0-95A0-1486CC7DCC0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{447B6BDB-136A-45F0-95A0-1486CC7DCC0E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE25BE5E-FD1D-049A-813D-63F320EA9E9B}.Debug|Any CPU.ActiveCfg = Debug
+		{BE25BE5E-FD1D-049A-813D-63F320EA9E9B}.Debug|Any CPU.Build.0 = Debug
+		{BE25BE5E-FD1D-049A-813D-63F320EA9E9B}.Release|Any CPU.ActiveCfg = Release
+		{BE25BE5E-FD1D-049A-813D-63F320EA9E9B}.Release|Any CPU.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F26830BD-E3C1-4767-861C-B0F05E8C3BC9}
+	EndGlobalSection
+EndGlobal
